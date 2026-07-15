@@ -1,0 +1,16 @@
+{
+    "books": [
+        {
+            "id": 2,
+            "name": "padre rico, padre pobre",
+            "author": "F. Scott Fitzgerald",
+            "year": 1980
+        },
+        {
+            "id": 3,
+            "name": "EASDAS",
+            "author": "F. Scott Fitzgerald",
+            "year": 1925
+        }
+    ]
+}
